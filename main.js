@@ -754,7 +754,6 @@ function fetchDetail(sourceId) {
       source: host.source,
       title: episode.title.trim() || "第" + index + "集",
       videoUrl: episode.hls,
-      pageUrl: episode.url,
       currentEpisode: index,
     });
   }
